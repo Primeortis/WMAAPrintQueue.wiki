@@ -40,4 +40,4 @@ All other users only have access to download or submit a new print with the file
 Here you can add new categories and printers to the system. You can also view the maintenance logs of different printers, delete all maintenance messages, and download them as a CSV (spreadsheet) file. 
 
 # Authorize Users
-This page allows you to whitelist personal emails for access to the system. Emails only need to be present on the whitelist during sign up, and can be removed afterward without removing the user's access to the system.   
+This page allows you to whitelist personal emails for access to the system. Emails only need to be present on the whitelist during sign up, and can be removed afterward without removing the user's access to the system. You can remove a 3rd party user's access using the [User Management Page](#Edit-Users)
