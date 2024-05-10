@@ -4,7 +4,7 @@ Here you can pull up account-specific information about a particular user. The s
 Once an account is pulled up, you can see information as well as perform various actions on the account. 
 ![Results from user search](https://github.com/Primeortis/WMAAPrintQueue/assets/73202878/7851e6ab-31c5-41fc-b118-effc03c92375)   
 ## Edit User
-This option will open a modal to change the role of the user. 
+This option will open a modal to change the role of the user. [Read More Here](wiki/Miscellaneous#Role-Heirarchy)  
 ## Pause User
 This option will disable the user's account, maintaining their information but preventing them from signing in. If you want to "ban" a user from the system, this is the best way to do so, as they will not be able to take any action using that account. 
 ## Delete User
@@ -37,7 +37,7 @@ All other users only have access to download or submit a new print with the file
 
 # Manage Printers
 ![Manage Printers page](https://github.com/Primeortis/WMAAPrintQueue/assets/73202878/de133444-4fda-4f4a-bce2-0927b17a7070)  
-Here you can add new categories and printers to the system. You can also view the maintenance logs of different printers, delete all maintenance messages, and download them as a CSV (spreadsheet) file. 
+Here you can add new categories and printers to the system. [You can read more about categories and printers here](wiki/Miscellaneous#Category-vs-Printer:-What's-the-difference?) You can also view the maintenance logs of different printers, delete all maintenance messages, and download them as a CSV (spreadsheet) file. 
 
 # Authorize Users
 This page allows you to whitelist personal emails for access to the system. Emails only need to be present on the whitelist during sign up, and can be removed afterward without removing the user's access to the system. You can remove a 3rd party user's access using the [User Management Page](#Edit-Users)
